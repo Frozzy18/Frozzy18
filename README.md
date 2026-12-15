@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Nikita 👋</h1>
+<h3 align="center">Student, learning Git & API</h3>
 
-<!--
-**Frozzy18/Frozzy18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 О себе
+- 🎓 Учусь на IT-специальности
+- 🌱 Сейчас изучаю Git, GitHub и работу с API
+- 📫 Связаться: nikita_kornev220@mail.ru
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Навыки
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### 📊 Статистика GitHub
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ВАШ_НИКНЕЙМ&show_icons=true&theme=dark)
+
+### 🔥 Streak
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ВАШ_НИКНЕЙМ&theme=dark)
